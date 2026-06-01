@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Astroworld",
+        "imageName": "astroworld",
+        "artistName": "Travis Scott",
+        "isFavorite": false
+    },
+    {
+        "id": 2,
+        "name": "DAMN.",
+        "imageName": "damn",
+        "artistName": "Kendrick Lamar",
+        "isFavorite": false
+    },
+    {
+        "id": 3,
+        "name": "After Hours",
+        "imageName": "afterhours",
+        "artistName": "The Weeknd",
+        "isFavorite": false
+    }
+]
